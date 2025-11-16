@@ -9,7 +9,7 @@ If any files are added it will parse and log for each subsequent file. At anytim
 ## Usage
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/cking94/json-cli-parser
 
 cd json-cli-parser
 
