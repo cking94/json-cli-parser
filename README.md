@@ -22,7 +22,7 @@ npm run clean
 
 ### Schema
 
-```json
+```bash
 //Each input JSON file must contain at minimum:
 
 {
