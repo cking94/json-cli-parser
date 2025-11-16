@@ -1,0 +1,9 @@
+{
+    "id": "user_002",
+    "timestamp": "2025-11-14T10:05:00Z",
+    "payload": {
+      "action": "upload",
+      "filename": "report.pdf"
+    }
+  }
+  

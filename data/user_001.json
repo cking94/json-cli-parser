@@ -1,0 +1,9 @@
+{
+    "id": "user_001",
+    "timestamp": "2025-11-14T10:00:00Z",
+    "payload": {
+      "action": "login",
+      "ip": "192.168.1.1"
+    }
+  }
+  

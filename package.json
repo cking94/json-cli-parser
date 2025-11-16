@@ -1,0 +1,22 @@
+{
+    "name": "json-cli-pipeline",
+    "version": "1.0.0",
+    "description": "CLI tool to watch, validate, transform, and optionally generate JSON files",
+    "type": "module",
+    "engines": {
+      "node": ">=18"
+    },
+    "bin": {
+      "json-cli": "./cli_json_parser.js"
+    },
+    "scripts": {
+      "start": "node cli_json_parser.js data processed",
+      "clean": "rm -rf processed/* process.log"
+    },
+    "dependencies": {},
+    "devDependencies": {},
+    "keywords": ["cli", "json", "pipeline", "watch", "node"],
+    "author": "",
+    "license": "MIT"
+  }
+  

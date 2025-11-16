@@ -1,0 +1,8 @@
+{
+    "id": "user_005",
+    "payload": {
+      "action": "delete",
+      "filename": "old_data.csv"
+    }
+  }
+  
